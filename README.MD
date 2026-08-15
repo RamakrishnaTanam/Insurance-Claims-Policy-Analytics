@@ -200,14 +200,14 @@ Used:
 
 The dashboard provides stakeholders with a centralized view of insurance performance and enables them to:
 
--Monitor premium and coverage performance
--Identify high-performing policy types
--Monitor active vs inactive policies
--Investigate rejected claims
--Analyze claim exposure across policy types
--Identify high-claim age groups
--Compare customer demographics
--Drill down into policy and claim-level information
+- Monitor premium and coverage performance
+- Identify high-performing policy types
+- Monitor active vs inactive policies
+- Investigate rejected claims
+- Analyze claim exposure across policy types
+- Identify high-claim age groups
+- Compare customer demographics
+- Drill down into policy and claim-level information
 
 ## 🔗 Project Live Link:
 (https://app.powerbi.com/links/4M_CroUv2W?ctid=ede1b920-fc20-44a6-82c8-a6cff405b1f4&pbi_source=linkShare)
