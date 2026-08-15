@@ -35,6 +35,9 @@ Build an interactive insurance analytics dashboard to answer key business questi
 | ⚠️ Inactive Policies | **25%** |
 
 ---
+## 🔗 Project Live Link:
+(https://app.powerbi.com/links/4M_CroUv2W?ctid=ede1b920-fc20-44a6-82c8-a6cff405b1f4&pbi_source=linkShare)
+
 
 ## 🔍 Analysis Performed
 
